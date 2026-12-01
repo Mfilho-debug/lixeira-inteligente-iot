@@ -1,12 +1,41 @@
-# Lixeira Inteligente
+# 🗑️ Lixeira Inteligente — IoT
 
-Protótipo de Internet das Coisas (IoT) para monitorar o nível de ocupação de lixeiras e notificar automaticamente a equipe de coleta quando uma lixeira está cheia.
+### Monitoramento inteligente de resíduos utilizando Internet das Coisas
 
-Projeto da disciplina **Objetos Inteligentes Conectados** — Universidade Presbiteriana Mackenzie.
+A gestão eficiente de resíduos sólidos é um dos grandes desafios enfrentados pelas cidades modernas. A ausência de monitoramento dos pontos de coleta pode ocasionar o transbordamento de lixeiras, o acúmulo inadequado de resíduos e o desperdício de recursos durante as operações de coleta.
 
-- **Vídeo de demonstração:**https://youtu.be/b9cXbZGETeo
-- **Integrantes:** Gabriel Freitas, Lucas Ricci, Melissa Zanelato Lupinacci e Moisés Manoel Santos
-- **Agenda 2030 da ONU:** ODS 11 (Cidades e Comunidades Sustentáveis), meta 11.6, que trata de reduzir o impacto ambiental negativo das cidades, com atenção especial à gestão de resíduos municipais.
+Pensando nesse cenário, desenvolvemos a **Lixeira Inteligente**, um protótipo baseado em **Internet das Coisas (IoT)** que tem como objetivo automatizar o monitoramento do nível de ocupação de lixeiras, identificar situações críticas e notificar automaticamente as equipes responsáveis pela coleta.
+
+O sistema utiliza dispositivos **ESP32** integrados a sensores para monitorar o nível de resíduos. Por meio do protocolo de comunicação **MQTT**, as informações são transmitidas para uma infraestrutura de processamento, armazenamento e visualização de dados, composta por **Node-RED, InfluxDB e Grafana**.
+
+Quando uma lixeira atinge um nível crítico de ocupação, o sistema envia automaticamente uma notificação pelo **Telegram**, permitindo que a equipe responsável seja informada e possa organizar a coleta de maneira mais eficiente.
+
+Além disso, o protótipo conta com a abertura automatizada da tampa por meio de um servomotor, tornando a utilização mais prática e reduzindo a necessidade de contato físico com a lixeira.
+
+O projeto foi desenvolvido como parte da disciplina **Objetos Inteligentes Conectados**, da **Universidade Presbiteriana Mackenzie**, com o propósito de demonstrar como a integração entre hardware, software e conectividade pode oferecer soluções inteligentes para problemas presentes na infraestrutura urbana.
+
+## 🌱 Alinhamento com a Agenda 2030 da ONU
+
+O projeto está alinhado ao **Objetivo de Desenvolvimento Sustentável 11 (ODS 11) — Cidades e Comunidades Sustentáveis**, especialmente à **meta 11.6**, que busca reduzir o impacto ambiental negativo das cidades, com atenção especial à gestão de resíduos municipais.
+
+Ao possibilitar o monitoramento remoto da ocupação das lixeiras e auxiliar no planejamento das coletas, a solução demonstra como a tecnologia pode contribuir para uma gestão de resíduos mais eficiente, inteligente e sustentável.
+
+## 🎥 Demonstração
+
+[▶️ Assista ao vídeo de demonstração do projeto](https://youtu.be/b9cXbZGETeo)
+
+## 👨‍💻 Integrantes
+
+- Gabriel Freitas
+- Lucas Ricci
+- Melissa Zanelato Lupinacci
+- Moisés Manoel Santos
+
+## 🎓 Informações acadêmicas
+
+- **Instituição:** Universidade Presbiteriana Mackenzie
+- **Disciplina:** Objetos Inteligentes Conectados
+- **Projeto:** Lixeira Inteligente — IoT
 
 ## Dashboard
 
